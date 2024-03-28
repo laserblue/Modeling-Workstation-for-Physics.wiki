@@ -3,6 +3,7 @@ Welcome to the Modeling-Workstation-for-Physics wiki!
 The Goal is to create a workstation for student practitioners of physics, first, that could then be used by working professionals
 
 Modeling-Workstation-for-Physics
+
 An integrated modeling workstation for Physics including an A.I. assisted conversational reading system with a GUI similar to ASK hypermedia systems such as ASK Michael (https://www.mccormick.northwestern.edu/computer-science/documents/tech-reports/pre-1999/tech_rep_52.pdf ) and the "Engines for Education" hyperbook by Roger C. Schank and Chip Cleary (https://www.engines4ed.org/hyperbook/).
 
 [Place image of prototype GUI here]
@@ -54,9 +55,11 @@ The words "graphical" and "visual" are being used here to make it clear that the
    
      Access to A.I. assistant semi-socratic mentor and synthetic interviews with famous physicists
     
-     Text or video chat access to a live, trained, socratic and semi-socratic experiential learning Mentor
-    
-     Access to translated text chat and translated video chat with peers (individual and group)
+     Translated Text or translated video chat access to a live, trained, socratic and semi-socratic experiential learning Mentor
+
+     Translated e-mail access to a trained, socratic and semi-socratic experiential learning Mentor or Coach
+
+     Access to translated text chat, translated video chat, or translated e-mail with peers (individual private messaging and group forums, webinars, conferences etc.)
 
      Access to IRIS.ai https://iris.ai/features/
 
