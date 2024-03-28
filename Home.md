@@ -37,6 +37,11 @@ https://scholar.archive.org/work/3gmdxv4h2zbkhbkd5d33sujzbi
 NOTE: The Workstation search engine will have a GUI rather than a text-based search field as in Google Search or an OpenAI chatGPT text input chat field. Such a HUD GUI makes the possible lines of a search inquiry about a subject and the content of videos more transparent and accessible. It is similar to using a subject directory tree or an Infranodus knowledge graph.
 
 #### A.I. assisted Conversational Reading System and search agents
+
+#### "Corporate"/Working Physicist Memory Knowledge Management System
+    
+      A database of short video clips of the "war stories" of professional physicists and professionals whose occupation involves knowledge and use of physics will be curated for selection by an A.I. system based on knowledge of the student's previous inquiries, previous projects and results, current project and current inquiries. See Socratic Arts™ ExTRA™ knowledge management systems (https://www.socraticarts.com/solution?solution=extra&id=17).
+
 #### SCAPES
 Scapes: Participatory reference
 Source: https://vimeo.com/166407082
@@ -53,7 +58,7 @@ The words "graphical" and "visual" are being used here to make it clear that the
 #### Communications
      Access to A.I. assistant and cognitive companion able to select most relevant video clip and information from "corporate" knowledge management system based on knowledge of student previous work, previous inquiries, current project and current inquiries.
    
-     Access to A.I. assistant semi-socratic mentor and synthetic interviews with famous physicists
+     Access to A.I. assistant semi-socratic mentor and synthetic interviews with famous physicists and other experts
     
      Translated Text or translated video chat access to a live, trained, socratic and semi-socratic experiential learning Mentor
 
