@@ -2,7 +2,7 @@ Welcome to the Modeling-Workstation-for-Physics wiki!
 
 The Goal is to create a workstation for student practitioners of physics, first, that could then be used by working professionals
 
-Modeling-Workstation-for-Physics
+## Modeling-Workstation-for-Physics
 
 An integrated modeling workstation for Physics including an A.I. assisted conversational reading system with a GUI similar to ASK hypermedia systems such as ASK Michael (https://www.mccormick.northwestern.edu/computer-science/documents/tech-reports/pre-1999/tech_rep_52.pdf ) and the "Engines for Education" hyperbook by Roger C. Schank and Chip Cleary (https://www.engines4ed.org/hyperbook/).
 
